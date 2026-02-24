@@ -1,0 +1,15 @@
+apiVersion: "v2"
+type: "application"
+name: "hello-connector"
+version: 0.0.0
+description: "Example Connector."
+home: "https://bitbucket.org/pryoninc/hello-connector#readme"
+
+maintainers:
+  - name: "William Huang"
+    email: "whuang@pryoninc.com"
+
+dependencies:
+  - name: "pryon-microservice"
+    repository: "oci://us-docker.pkg.dev/operations-214718/pryon-helm-charts"
+    version: 0.62.0-1470
